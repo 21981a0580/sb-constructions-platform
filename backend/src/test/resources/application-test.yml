@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:sbtest;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+app:
+  bootstrap:
+    admin-email: testadmin@sbconstructions.in
+    admin-password: TestAdmin@2026!
+    admin-name: Test Admin
+  storage:
+    local-dir: ./target/test-uploads

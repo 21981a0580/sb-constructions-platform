@@ -1,0 +1,44 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: sb_constructions
+      POSTGRES_USER: ${DB_USERNAME:-sb_admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-sb_secret}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-sb_admin} -d sb_constructions"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  platform:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: postgres
+      DB_URL: jdbc:postgresql://postgres:5432/sb_constructions
+      DB_USERNAME: ${DB_USERNAME:-sb_admin}
+      DB_PASSWORD: ${DB_PASSWORD:-sb_secret}
+      JWT_SECRET: ${JWT_SECRET:-replace_with_32_byte_random_secret_in_production}
+      BOOTSTRAP_ADMIN_EMAIL: ${BOOTSTRAP_ADMIN_EMAIL:-}
+      BOOTSTRAP_ADMIN_PASSWORD: ${BOOTSTRAP_ADMIN_PASSWORD:-}
+      REDIS_HOST: redis
+    ports:
+      - "8080:8080"
+    volumes:
+      - private_uploads:/app/uploads
+
+volumes:
+  pg_data:
+  private_uploads:

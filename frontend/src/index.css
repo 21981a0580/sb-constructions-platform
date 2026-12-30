@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #FAF8F5;
+    color: #141416;
+  }
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.luxury-card {
+  @apply bg-white border border-stone-200/80 rounded-2xl shadow-sm transition-all duration-300;
+}
+.luxury-card:hover {
+  @apply shadow-xl border-gold/40;
+}
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-gold text-charcoal font-semibold text-sm tracking-wide hover:bg-gold-dark hover:text-white transition-all;
+}
+.btn-dark {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-charcoal text-white font-semibold text-sm tracking-wide hover:bg-obsidian transition-all;
+}
+.btn-outline-gold {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-gold text-gold-dark font-semibold text-sm tracking-wide hover:bg-gold hover:text-charcoal transition-all;
+}
+.input-field {
+  @apply w-full rounded-lg border border-stone-300 bg-white px-3.5 py-2.5 text-sm text-charcoal focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25;
+}

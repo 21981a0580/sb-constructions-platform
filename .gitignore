@@ -1,0 +1,16 @@
+node_modules/
+frontend/dist/
+frontend/coverage/
+backend/target/
+backend/uploads/
+data/
+.idea/
+*.iml
+.vscode/
+.env
+.env.local
+.env.production
+*.log
+*.h2.db
+*.mv.db
+*.trace.db
