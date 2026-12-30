@@ -6,7 +6,7 @@ import { useAuth } from '../context/AuthContext';
 export const PublicLayout: React.FC = () => {
   const { isAuthenticated, isAdmin } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER || '919000524501';
+  const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER || '919100635772';
 
   const navItems = [
     { to: '/', label: 'Home' },
@@ -138,10 +138,10 @@ export const PublicLayout: React.FC = () => {
           <div>
             <h4 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">Head Office</h4>
             <p className="text-sm text-stone-400 leading-relaxed">
-              Level 4, Jubilee Enclave, HITEC City, Hyderabad, Telangana 500081
+              Gajuwaka, Vadlapudi, Visakhapatnam, Andhra Pradesh
             </p>
             <p className="text-sm text-stone-300 mt-3 flex items-center gap-2">
-              <Phone className="w-4 h-4 text-gold" /> +91 90005 24501
+              <Phone className="w-4 h-4 text-gold" /> +91 91006 35772
             </p>
             <p className="text-sm text-stone-400 mt-1">contact@sbconstructions.in</p>
             <a

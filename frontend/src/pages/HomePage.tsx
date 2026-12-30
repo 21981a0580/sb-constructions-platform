@@ -308,7 +308,7 @@ export const HomePage: React.FC = () => {
           <div className="flex flex-wrap gap-4 relative z-10">
             <Link to="/contact" className="btn-gold">Request Free Consultation</Link>
             <a
-              href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || '919000524501'}`}
+              href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || '919100635772'}`}
               target="_blank"
               rel="noreferrer"
               className="btn-outline-gold !text-white !border-white/30 hover:!bg-emerald-600 hover:!border-emerald-600"

@@ -93,10 +93,10 @@ public class BootstrapDataInitializer implements CommandLineRunner {
                     new SiteSetting("founderName", "Founder & Managing Director"),
                     new SiteSetting("founderTitle", "Principal Architect & Managing Director, SB Constructions"),
                     new SiteSetting("founderQuote", "Every landmark begins with disciplined structural engineering, timeless architectural proportion, and complete transparency with the families and enterprises who trust us."),
-                    new SiteSetting("phone", "+91 90005 24501"),
-                    new SiteSetting("whatsapp", "919000524501"),
+                    new SiteSetting("phone", "+91 91006 35772"),
+                    new SiteSetting("whatsapp", "919100635772"),
                     new SiteSetting("email", "contact@sbconstructions.in"),
-                    new SiteSetting("address", "Level 4, Jubilee Enclave, HITEC City, Hyderabad, Telangana 500081")
+                    new SiteSetting("address", "Gajuwaka, Vadlapudi, Visakhapatnam, Andhra Pradesh")
             ));
         }
 

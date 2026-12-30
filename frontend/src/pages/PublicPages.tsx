@@ -386,12 +386,12 @@ export const ContactPage: React.FC = () => {
           Tell us about your plot, renovation, or commercial project. Our senior architect and estimation team will reach out within 24 hours.
         </p>
         <div className="mt-8 space-y-4 text-sm">
-          <div className="flex items-center gap-3"><Phone className="w-5 h-5 text-gold-dark" /> +91 90005 24501</div>
+          <div className="flex items-center gap-3"><Phone className="w-5 h-5 text-gold-dark" /> +91 91006 35772</div>
           <div className="flex items-center gap-3"><Mail className="w-5 h-5 text-gold-dark" /> contact@sbconstructions.in</div>
-          <div className="flex items-center gap-3"><MapPin className="w-5 h-5 text-gold-dark" /> Jubilee Enclave, HITEC City, Hyderabad</div>
+          <div className="flex items-center gap-3"><MapPin className="w-5 h-5 text-gold-dark" /> Gajuwaka, Vadlapudi, Visakhapatnam, Andhra Pradesh</div>
         </div>
         <a
-          href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || '919000524501'}`}
+          href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || '919100635772'}`}
           target="_blank"
           rel="noreferrer"
           className="mt-8 inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700"
@@ -436,7 +436,7 @@ export const ContactPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Site Location</label>
-              <input className="input-field" placeholder="e.g., Jubilee Hills, Hyderabad" value={form.projectLocation} onChange={(e) => setForm({ ...form, projectLocation: e.target.value })} />
+              <input className="input-field" placeholder="e.g., Gajuwaka, Visakhapatnam" value={form.projectLocation} onChange={(e) => setForm({ ...form, projectLocation: e.target.value })} />
             </div>
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Estimated Budget</label>
